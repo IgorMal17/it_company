@@ -1,7 +1,7 @@
-﻿using Sporting_goods_store.Models;
+﻿using it_company.models;
 using System.Data;
 
-namespace Sporting_goods_store
+namespace it_company
 {
     public partial class FormLogin : Form
     {
@@ -22,7 +22,7 @@ namespace Sporting_goods_store
                 return;
             }
 
-            using (var db = new SportingGoodsContext())
+            using (var db = new ItCompanyContext())
             {
                 var user = db.Users
                     .Where(w => w.Email == txtLogin.Text && w.Password == txtPassword.Text)

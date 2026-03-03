@@ -1,4 +1,4 @@
-﻿namespace Sporting_goods_store
+﻿namespace it_company
 {
     partial class FormLogin
     {
